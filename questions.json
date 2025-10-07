@@ -1,0 +1,152 @@
+{
+  "heading": "Punctuations",
+  "topics": [
+    {
+      "heading": "Punctuations",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "What goes here:<br> \"Oh no ___ I forgot my lunch\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct punctuation:<br> \"Do you prefer cats ___ dogs ___ or fish\"",
+    "options": ["..."," , , ?", "! ! !", "? ? ?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct punctuation:<br> \"The movie was funny ___ exciting ___ and scary ____\"",
+    "options": ["..."," , , .", "! ! !", "? ? ?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What goes at the end of \"Can you help me with my homework\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "Which punctuation mark goes here:<br> \"First ___ put on your shoes\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "What punctuation goes here:<br> \"Hurry ___ We're going to be late\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which punctuation mark should be used at the end of this sentence: \"I love ice cream\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "What punctuation mark goes at the end of \"What is your favourite colour\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Stop _______ Look both ways before crossing the street.",
+    "options": [".", "!"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Choose the correct punctuation for this sentence:<br> \"Watch out ___ There's a big puddle\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "What goes at the end of \"Please close the door\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "My dog's name is Buddy _______ He is very friendly.",
+    "options": [",", "."],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the correct punctuation:<br> \"Ouch ___ That hurt\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Are you coming to my party on Saturday _______",
+    "options": ["?", "."],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "What punctuation mark goes here:<br> \"After school ___ I go to soccer practice\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "After lunch _______ we will have recess.",
+    "options": ["!", ","],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct punctuation:<br> \"My address is 123 Main St ___ New York ___ NY\"",
+    "options": [". .", ", ,", "! !", "? ?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "What punctuation mark goes here:<br> \"Yes ___ I would like some cake\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "What punctuation goes here:<br> \"Tomorrow ___ we have a field trip to the zoo\"",
+    "options": [".", ",", "!", "?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "A comma is a punctuation mark (,) that's used to show surprise emotions and separate parts of a sentence.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Choose the correct sentence using “equipment.”",
+    "options": [
+      "The driveway was covered in equipment.",
+      "The team checked their camping equipment before leaving.",
+      "The instructions for assembling the furniture were equipment."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the idiom “The early bird gets the worm” mean?",
+    "options": [
+      "People who wake up early find food",
+      "Success comes to those who prepare early",
+      "Birds are better than worms"
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
